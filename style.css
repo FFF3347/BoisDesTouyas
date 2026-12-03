@@ -187,6 +187,46 @@ body {
   background: var(--green-100);
 }
 
+.btn-outline-dark {
+  border: 1.5px solid var(--green-700);
+  color: var(--green-700);
+}
+
+.btn-outline-dark:hover {
+  background: var(--green-100);
+}
+
+/* ---------- FAQ ---------- */
+
+.faq {
+  max-width: 700px;
+  margin: 2.5rem auto 0;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.faq details {
+  background: var(--cream);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  box-shadow: 0 4px 16px rgba(29, 59, 42, 0.07);
+}
+
+.faq summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--green-900);
+  font-size: 1rem;
+}
+
+.faq details p {
+  margin: 0.6rem 0 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
 .scroll-hint {
   margin-top: 3rem;
   color: rgba(250, 247, 240, 0.8);
