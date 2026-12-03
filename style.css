@@ -314,6 +314,19 @@ body {
   margin-bottom: 0.35rem;
 }
 
+.legal {
+  margin-top: 1rem;
+  font-size: 0.78rem;
+  color: rgba(250, 247, 240, 0.6);
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#contact a {
+  color: var(--green-700);
+}
+
 /* ---------- Reveal animation ---------- */
 
 .reveal {
