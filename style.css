@@ -54,8 +54,20 @@ body {
   text-decoration: none;
   color: var(--green-900);
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
   line-height: 1.2;
+}
+
+.brand-logo {
+  height: 44px;
+  width: auto;
+  border-radius: 8px;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
 }
 
 .brand-name {
@@ -108,9 +120,8 @@ body {
   text-align: center;
   padding: 4rem 1.5rem;
   background:
-    radial-gradient(ellipse at 20% 15%, rgba(74, 124, 89, 0.35), transparent 55%),
-    radial-gradient(ellipse at 80% 85%, rgba(46, 93, 63, 0.4), transparent 55%),
-    linear-gradient(160deg, #24402f 0%, #1d3b2a 60%, #16291e 100%);
+    linear-gradient(rgba(22, 41, 30, 0.72), rgba(22, 41, 30, 0.82)),
+    url("assets/og-image.jpg") center / cover no-repeat;
   color: var(--cream);
 }
 
@@ -274,6 +285,36 @@ body {
 .card p {
   font-size: 0.95rem;
   margin: 0;
+}
+
+/* ---------- Gallery ---------- */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.gallery figure {
+  background: var(--cream);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 6px 24px rgba(29, 59, 42, 0.08);
+}
+
+.gallery img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery figcaption {
+  padding: 0.8rem 1rem;
+  font-size: 0.88rem;
+  color: var(--muted);
+  text-align: center;
 }
 
 /* ---------- Seasons ---------- */
