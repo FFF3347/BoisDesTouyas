@@ -408,6 +408,43 @@ body {
   color: var(--green-700);
 }
 
+.footer-link {
+  color: rgba(250, 247, 240, 0.85);
+  text-decoration: underline;
+}
+
+.legal-page {
+  text-align: left;
+  max-width: 720px;
+}
+
+.legal-page h1 {
+  font-family: var(--font-serif);
+  color: var(--green-900);
+  font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+  margin-bottom: 1.5rem;
+}
+
+.legal-page h2 {
+  font-family: var(--font-serif);
+  color: var(--green-700);
+  font-size: 1.2rem;
+  margin: 1.75rem 0 0.5rem;
+}
+
+.legal-page p {
+  color: var(--muted);
+  margin-bottom: 0.75rem;
+}
+
+.legal-page a {
+  color: var(--green-700);
+}
+
+.back-link {
+  margin-top: 2rem;
+}
+
 /* ---------- Reveal animation ---------- */
 
 .reveal {
