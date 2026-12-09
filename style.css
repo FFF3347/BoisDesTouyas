@@ -227,14 +227,10 @@ body {
   border-top: none;
 }
 
-.section-cta h2,
-.section-cta .lead {
+.section.section-cta h2,
+.section.section-cta .lead,
+.section.section-cta p {
   color: var(--color-paper);
-}
-
-.section-cta p {
-  color: var(--color-paper);
-  opacity: 0.92;
 }
 
 .section-cta .btn-outline {
