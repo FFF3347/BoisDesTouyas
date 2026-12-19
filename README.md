@@ -48,10 +48,11 @@ déploiement est automatique.
 - **Ne jamais committer** de données sensibles (IBAN/RIB, budget, dossiers
   administratifs avec données personnelles)
 - Mettre à jour en même temps le **Wix** (backup) ou le rediriger vers ce site
-- **Rescrit mécénat** (dossier DGFIP n° 33890137, déposé le 16/09/2026) :
-  réponse attendue d'ici le 16/03/2027 (silence = acceptation tacite) — puis
-  remplacer la mention « en cours » par « dons déductibles à 66 % » dans
-  `index.html` (section soutien + FAQ)
+- **Rescrit mécénat** (dossier DGFIP n° 33890137, déposé le 16/09/2026,
+  compléments demandés le 09/12/2026 et retournés le 08/12/2026) :
+  nouveau délai de 6 mois → réponse attendue d'ici le **09/06/2027**
+  (silence = acceptation tacite) — puis remplacer la mention « en cours »
+  par « dons déductibles à 66 % » dans `index.html` (section soutien + FAQ)
 - Annoncer les dates d'ateliers dans la section « Quatre saisons » dès
   confirmation
 - Identité légale : RNA W643014358 · SIREN 109625004 · SIRET 10962500400014 ·
