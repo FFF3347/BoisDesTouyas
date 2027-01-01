@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /BoisDesTouyas/legal.html
+
+Sitemap: https://fff3347.github.io/BoisDesTouyas/sitemap.xml
