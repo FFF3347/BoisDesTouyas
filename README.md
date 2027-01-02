@@ -11,18 +11,21 @@ remise de bois : un don n'est ni une condition ni un prix du bois, et la mise
 
 **Site en ligne :** https://fff3347.github.io/BoisDesTouyas/
 
-Site 100 % statique (HTML + CSS, aucun framework, aucun cookie ni traceur).
-La version Wix n'est pas le site officiel : c'est une base de travail
-conservée en backup. Ce dépôt est la référence.
+Site 100 % statique (HTML + CSS, aucun framework, aucun cookie ni traceur,
+aucune requête tierce, polices système). Version simple esprit flyer depuis
+le 01/01/2027. L'ancienne base de travail Wix a été dépubliée le 01/01/2027.
+Ce dépôt est la référence. Hébergement GitHub Pages confirmé, NAS exposé écarté.
 
 ## Structure du dépôt
 
 ```
 index.html      Page d'accueil (contenu principal)
 legal.html      Mentions légales & confidentialité (noindex)
-style.css       Feuille de style — thème « Garden » (palette OKLCH, conforme WCAG AA)
-assets/         logo.jpg, favicon.jpg, og-image.jpg (hero + partage)
-assets/photos/  3 photos du bois (galerie)
+style.css       Feuille de style, fond crème et vert foncé
+sitemap.xml     Plan du site pour les moteurs de recherche
+robots.txt      Règles d'exploration, legal.html exclue
+assets/         logo.jpg, favicon.jpg, og-image.jpg
+assets/photos/  visuels d'ambiance
 assets/         statuts-association-bois-des-touyas.pdf, flyer-bois-des-touyas.pdf
 ```
 
@@ -42,13 +45,21 @@ python3 -m http.server 8000   # puis ouvrir http://localhost:8000
 
 ## Déploiement (GitHub Pages)
 
-Le site est servi par GitHub Pages (HTTPS forcé) depuis la branche par défaut
-`vibe/bois-des-touyas-wix-79f80b` (miroir de `main`) : **Settings → Pages**.
-Toute poussée sur cette branche déploie automatiquement le site en 1-2 min.
+GitHub Pages sert la branche **main**, dossier racine, pas la branche par
+défaut. Toute fusion sur main déploie le site en quelques minutes.
+Propriété Search Console validée par balise HTML le 01/01/2027 : ne pas
+retirer la balise google-site-verification de index.html.
 
-Pour modifier le site : travailler sur une branche, faire valider la preview,
-puis fusionner. Ne pas pousser directement sur la branche déployée sans
-validation.
+Pour modifier le site : travailler sur une branche, faire valider la preview
+commit-pinnée, puis fusionner vers main. Ne pas pousser directement sur main
+sans validation.
+
+## Ateliers
+
+Quatre saisons, un dimanche par saison, 11 h / 15 h, enfants bienvenus,
+pique-nique familial, escape game et exploration. Dates à annoncer : le site
+et HelloAsso disent « en préparation » tant qu'elles ne sont pas fixées.
+Pas de WC, pas d'eau potable sur place.
 
 ## Points de vigilance
 
@@ -65,20 +76,14 @@ validation.
   pourront ouvrir droit à un reçu fiscal ; en attendant, aucun reçu n'est
   délivré, et le site ne doit pas promettre de déduction. À la réponse,
   mettre à jour la section soutien et la FAQ de `index.html`.
-- Annoncer les dates d'ateliers dans la section « Quatre saisons » dès
-  confirmation
+- Annoncer les dates d'ateliers dès confirmation
 - Identité légale : RNA W643014358 · SIREN 109625004 · SIRET 10962500400014 ·
   responsable de la publication : Frédéric Lalanne, Trésorier ·
   contact : boisdestouyas@outlook.com
 
-## Hébergement alternatif (Synology)
-
-Prévu à terme : Web Station sur NAS Synology, un hôte virtuel par dossier
-sous `/volume1/web/`, certificat Let's Encrypt, reverse proxy (port 443
-uniquement), et tâche planifiée `git pull` pour la synchro auto.
-
 ## Historique
 
-- Janvier 2027 : version mix — fusion de la version du dépôt et de la
-  version index.html versée par Fred (section « Récupérer du bois »,
-  chronologie, bureau), formulation du don alignée, rescrit corrigé.
+- 01/01/2027 : mix des deux versions du site, puis version simple esprit
+  flyer validée et publiée. Flyer 2027 reformulé publié. Page HelloAsso
+  alignée. Base Wix dépubliée. Sitemap, robots et Search Console.
+  Ateliers « en préparation », chronologie publique allégée.
